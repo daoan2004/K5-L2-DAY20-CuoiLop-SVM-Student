@@ -1,8 +1,3 @@
-# AGENTS.md — Day 20 Road/SVM video labelling lab (student repo)
-
-Context for AI coding assistants used by students in this repo. Students write their own
-guideline, labels, reports and decisions; an assistant may explain metrics, debug scripts and
-check file formats, but must not fabricate annotation results or agreement numbers.
 
 ## Do
 
