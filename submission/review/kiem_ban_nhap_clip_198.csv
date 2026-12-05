@@ -1,0 +1,12 @@
+﻿clip,frame,track_id,label,quan_sat
+clip_198,0,0,road_curb,Đường đỏ theo mép đoạn bó vỉa gần ở góc trái.
+clip_198,0,1,road_curb,Đường vàng ở đoạn bó vỉa phía xa. Rà đoạn ngang sát chân mép.
+clip_198,5,0,road_curb,"Đường đỏ ở mép dưới trái, ranh giới tối. Cần phóng lớn để xác nhận."
+clip_198,5,1,road_curb,"Đường vàng bám đoạn gần điểm gãy, cần rà phần ngang phía trái."
+clip_198,10,1,road_curb,Đoạn vàng ngang lấn khỏi phần chân bó vỉa nhìn rõ ở mép trái.
+clip_198,16,1,road_curb,Đường vàng theo hướng mép trái. Rà đoạn xa khi mép bị nhòe.
+clip_198,24,1,road_curb,Đường vàng theo cạnh phải đảo bó vỉa. Đầu gần dừng trước đáy ảnh.
+clip_198,32,1,road_curb,Đường vàng theo phần cạnh gần của đảo đang ra khỏi khung.
+clip_198,32,2,road_curb,Đường tím đi gần cạnh trước và cạnh phải của đảo kế tiếp.
+clip_198,40,2,road_curb,Đường tím theo hình chữ gấp của cạnh trước và cạnh phải. Cần rà sát chân cạnh trước.
+clip_198,49,2,road_curb,Đoạn tím ngang chạy sát đáy ảnh và thấp hơn chân cạnh trước của đảo.
