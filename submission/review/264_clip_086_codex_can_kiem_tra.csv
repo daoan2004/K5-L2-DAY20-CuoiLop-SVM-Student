@@ -1,0 +1,149 @@
+﻿track,frame,label,candidate_code,detail,status
+0,39,lane,QCV-23,polyline nhảy 85.5 px từ f38 sang f39 (ngưỡng 10 px),Pending visual confirmation
+0,40,lane,QCV-23,polyline nhảy 26.8 px từ f39 sang f40 (ngưỡng 10 px),Pending visual confirmation
+2,1,drivable,QCV-23,polygon nhảy 35.0 px từ f0 sang f1 (ngưỡng 10 px),Pending visual confirmation
+2,2,drivable,QCV-23,polygon nhảy 67.7 px từ f1 sang f2 (ngưỡng 10 px),Pending visual confirmation
+2,3,drivable,QCV-23,polygon nhảy 22.1 px từ f2 sang f3 (ngưỡng 10 px),Pending visual confirmation
+2,4,drivable,QCV-23,polygon nhảy 39.7 px từ f3 sang f4 (ngưỡng 10 px),Pending visual confirmation
+2,5,drivable,QCV-23,polygon nhảy 54.2 px từ f4 sang f5 (ngưỡng 10 px),Pending visual confirmation
+2,6,drivable,QCV-23,polygon nhảy 24.7 px từ f5 sang f6 (ngưỡng 10 px),Pending visual confirmation
+2,7,drivable,QCV-23,polygon nhảy 11.3 px từ f6 sang f7 (ngưỡng 10 px),Pending visual confirmation
+2,8,drivable,QCV-23,polygon nhảy 38.2 px từ f7 sang f8 (ngưỡng 10 px),Pending visual confirmation
+2,10,drivable,QCV-23,polygon nhảy 16.5 px từ f9 sang f10 (ngưỡng 10 px),Pending visual confirmation
+2,11,drivable,QCV-23,polygon nhảy 53.7 px từ f10 sang f11 (ngưỡng 10 px),Pending visual confirmation
+2,12,drivable,QCV-23,polygon nhảy 58.3 px từ f11 sang f12 (ngưỡng 10 px),Pending visual confirmation
+3,1,drivable,QCV-23,polygon nhảy 26.0 px từ f0 sang f1 (ngưỡng 10 px),Pending visual confirmation
+3,2,drivable,QCV-23,polygon nhảy 12.6 px từ f1 sang f2 (ngưỡng 10 px),Pending visual confirmation
+3,3,drivable,QCV-23,polygon nhảy 34.7 px từ f2 sang f3 (ngưỡng 10 px),Pending visual confirmation
+3,5,drivable,QCV-23,polygon nhảy 32.5 px từ f4 sang f5 (ngưỡng 10 px),Pending visual confirmation
+3,6,drivable,QCV-23,polygon nhảy 22.6 px từ f5 sang f6 (ngưỡng 10 px),Pending visual confirmation
+3,7,drivable,QCV-23,polygon nhảy 24.4 px từ f6 sang f7 (ngưỡng 10 px),Pending visual confirmation
+3,8,drivable,QCV-23,polygon nhảy 44.1 px từ f7 sang f8 (ngưỡng 10 px),Pending visual confirmation
+3,9,drivable,QCV-23,polygon nhảy 43.6 px từ f8 sang f9 (ngưỡng 10 px),Pending visual confirmation
+3,10,drivable,QCV-23,polygon nhảy 10.2 px từ f9 sang f10 (ngưỡng 10 px),Pending visual confirmation
+3,13,drivable,QCV-23,polygon nhảy 89.5 px từ f12 sang f13 (ngưỡng 10 px),Pending visual confirmation
+3,14,drivable,QCV-23,polygon nhảy 21.2 px từ f13 sang f14 (ngưỡng 10 px),Pending visual confirmation
+3,15,drivable,QCV-23,polygon nhảy 32.5 px từ f14 sang f15 (ngưỡng 10 px),Pending visual confirmation
+3,16,drivable,QCV-23,polygon nhảy 33.9 px từ f15 sang f16 (ngưỡng 10 px),Pending visual confirmation
+3,17,drivable,QCV-23,polygon nhảy 18.6 px từ f16 sang f17 (ngưỡng 10 px),Pending visual confirmation
+3,18,drivable,QCV-23,polygon nhảy 22.9 px từ f17 sang f18 (ngưỡng 10 px),Pending visual confirmation
+3,20,drivable,QCV-23,polygon nhảy 10.3 px từ f19 sang f20 (ngưỡng 10 px),Pending visual confirmation
+3,21,drivable,QCV-23,polygon nhảy 22.9 px từ f20 sang f21 (ngưỡng 10 px),Pending visual confirmation
+3,22,drivable,QCV-23,polygon nhảy 16.5 px từ f21 sang f22 (ngưỡng 10 px),Pending visual confirmation
+3,23,drivable,QCV-23,polygon nhảy 17.3 px từ f22 sang f23 (ngưỡng 10 px),Pending visual confirmation
+3,27,drivable,QCV-23,polygon nhảy 48.2 px từ f26 sang f27 (ngưỡng 10 px),Pending visual confirmation
+3,30,drivable,QCV-23,polygon nhảy 57.8 px từ f29 sang f30 (ngưỡng 10 px),Pending visual confirmation
+3,37,drivable,QCV-23,polygon nhảy 54.3 px từ f36 sang f37 (ngưỡng 10 px),Pending visual confirmation
+3,39,drivable,QCV-23,polygon nhảy 36.6 px từ f38 sang f39 (ngưỡng 10 px),Pending visual confirmation
+3,42,drivable,QCV-23,polygon nhảy 24.5 px từ f41 sang f42 (ngưỡng 10 px),Pending visual confirmation
+3,46,drivable,QCV-23,polygon nhảy 14.4 px từ f45 sang f46 (ngưỡng 10 px),Pending visual confirmation
+6,1,drivable,QCV-23,polygon nhảy 11.4 px từ f0 sang f1 (ngưỡng 10 px),Pending visual confirmation
+6,2,drivable,QCV-23,polygon nhảy 48.6 px từ f1 sang f2 (ngưỡng 10 px),Pending visual confirmation
+6,3,drivable,QCV-23,polygon nhảy 87.5 px từ f2 sang f3 (ngưỡng 10 px),Pending visual confirmation
+6,4,drivable,QCV-23,polygon nhảy 14.2 px từ f3 sang f4 (ngưỡng 10 px),Pending visual confirmation
+6,5,drivable,QCV-23,polygon nhảy 37.7 px từ f4 sang f5 (ngưỡng 10 px),Pending visual confirmation
+6,6,drivable,QCV-23,polygon nhảy 69.0 px từ f5 sang f6 (ngưỡng 10 px),Pending visual confirmation
+6,7,drivable,QCV-23,polygon nhảy 13.2 px từ f6 sang f7 (ngưỡng 10 px),Pending visual confirmation
+6,8,drivable,QCV-23,polygon nhảy 91.1 px từ f7 sang f8 (ngưỡng 10 px),Pending visual confirmation
+6,10,drivable,QCV-23,polygon nhảy 26.8 px từ f9 sang f10 (ngưỡng 10 px),Pending visual confirmation
+6,11,drivable,QCV-23,polygon nhảy 29.7 px từ f10 sang f11 (ngưỡng 10 px),Pending visual confirmation
+6,12,drivable,QCV-23,polygon nhảy 54.0 px từ f11 sang f12 (ngưỡng 10 px),Pending visual confirmation
+6,15,drivable,QCV-23,polygon nhảy 64.4 px từ f14 sang f15 (ngưỡng 10 px),Pending visual confirmation
+6,16,drivable,QCV-23,polygon nhảy 16.2 px từ f15 sang f16 (ngưỡng 10 px),Pending visual confirmation
+6,17,drivable,QCV-23,polygon nhảy 17.5 px từ f16 sang f17 (ngưỡng 10 px),Pending visual confirmation
+6,18,drivable,QCV-23,polygon nhảy 19.0 px từ f17 sang f18 (ngưỡng 10 px),Pending visual confirmation
+6,19,drivable,QCV-23,polygon nhảy 10.5 px từ f18 sang f19 (ngưỡng 10 px),Pending visual confirmation
+6,20,drivable,QCV-23,polygon nhảy 47.3 px từ f19 sang f20 (ngưỡng 10 px),Pending visual confirmation
+6,21,drivable,QCV-23,polygon nhảy 67.1 px từ f20 sang f21 (ngưỡng 10 px),Pending visual confirmation
+6,23,drivable,QCV-23,polygon nhảy 64.7 px từ f22 sang f23 (ngưỡng 10 px),Pending visual confirmation
+6,24,drivable,QCV-23,polygon nhảy 20.5 px từ f23 sang f24 (ngưỡng 10 px),Pending visual confirmation
+6,26,drivable,QCV-23,polygon nhảy 46.1 px từ f25 sang f26 (ngưỡng 10 px),Pending visual confirmation
+6,27,drivable,QCV-23,polygon nhảy 45.2 px từ f26 sang f27 (ngưỡng 10 px),Pending visual confirmation
+6,28,drivable,QCV-23,polygon nhảy 18.8 px từ f27 sang f28 (ngưỡng 10 px),Pending visual confirmation
+6,29,drivable,QCV-23,polygon nhảy 12.8 px từ f28 sang f29 (ngưỡng 10 px),Pending visual confirmation
+6,30,drivable,QCV-23,polygon nhảy 90.3 px từ f29 sang f30 (ngưỡng 10 px),Pending visual confirmation
+6,31,drivable,QCV-23,polygon nhảy 16.1 px từ f30 sang f31 (ngưỡng 10 px),Pending visual confirmation
+6,32,drivable,QCV-23,polygon nhảy 89.1 px từ f31 sang f32 (ngưỡng 10 px),Pending visual confirmation
+6,33,drivable,QCV-23,polygon nhảy 24.1 px từ f32 sang f33 (ngưỡng 10 px),Pending visual confirmation
+6,35,drivable,QCV-23,polygon nhảy 31.2 px từ f34 sang f35 (ngưỡng 10 px),Pending visual confirmation
+6,36,drivable,QCV-23,polygon nhảy 21.1 px từ f35 sang f36 (ngưỡng 10 px),Pending visual confirmation
+6,37,drivable,QCV-23,polygon nhảy 120.7 px từ f36 sang f37 (ngưỡng 10 px),Pending visual confirmation
+6,38,drivable,QCV-23,polygon nhảy 29.8 px từ f37 sang f38 (ngưỡng 10 px),Pending visual confirmation
+6,39,drivable,QCV-23,polygon nhảy 35.9 px từ f38 sang f39 (ngưỡng 10 px),Pending visual confirmation
+6,40,drivable,QCV-23,polygon nhảy 52.5 px từ f39 sang f40 (ngưỡng 10 px),Pending visual confirmation
+6,41,drivable,QCV-23,polygon nhảy 81.4 px từ f40 sang f41 (ngưỡng 10 px),Pending visual confirmation
+6,42,drivable,QCV-23,polygon nhảy 30.4 px từ f41 sang f42 (ngưỡng 10 px),Pending visual confirmation
+6,43,drivable,QCV-23,polygon nhảy 23.1 px từ f42 sang f43 (ngưỡng 10 px),Pending visual confirmation
+6,44,drivable,QCV-23,polygon nhảy 35.5 px từ f43 sang f44 (ngưỡng 10 px),Pending visual confirmation
+6,45,drivable,QCV-23,polygon nhảy 52.5 px từ f44 sang f45 (ngưỡng 10 px),Pending visual confirmation
+6,46,drivable,QCV-23,polygon nhảy 41.9 px từ f45 sang f46 (ngưỡng 10 px),Pending visual confirmation
+6,47,drivable,QCV-23,polygon nhảy 10.5 px từ f46 sang f47 (ngưỡng 10 px),Pending visual confirmation
+6,48,drivable,QCV-23,polygon nhảy 17.1 px từ f47 sang f48 (ngưỡng 10 px),Pending visual confirmation
+6,49,drivable,QCV-23,polygon nhảy 20.8 px từ f48 sang f49 (ngưỡng 10 px),Pending visual confirmation
+12,7,lane,QCV-23,polyline nhảy không đo được (hai frame gần như không chồng nhau) từ f6 sang f7 (ngưỡng 10 px),Pending visual confirmation
+12,25,lane,QCV-23,polyline nhảy không đo được (hai frame gần như không chồng nhau) từ f24 sang f25 (ngưỡng 10 px),Pending visual confirmation
+12,45,lane,QCV-23,polyline nhảy không đo được (hai frame gần như không chồng nhau) từ f44 sang f45 (ngưỡng 10 px),Pending visual confirmation
+15,12,road_curb,QCV-23,polyline nhảy 26.1 px từ f11 sang f12 (ngưỡng 10 px),Pending visual confirmation
+15,14,road_curb,QCV-23,polyline nhảy 12.8 px từ f13 sang f14 (ngưỡng 10 px),Pending visual confirmation
+15,15,road_curb,QCV-23,polyline nhảy 13.6 px từ f14 sang f15 (ngưỡng 10 px),Pending visual confirmation
+15,17,road_curb,QCV-23,polyline nhảy 25.1 px từ f16 sang f17 (ngưỡng 10 px),Pending visual confirmation
+15,19,road_curb,QCV-23,polyline nhảy 18.0 px từ f18 sang f19 (ngưỡng 10 px),Pending visual confirmation
+15,20,road_curb,QCV-23,polyline nhảy 21.4 px từ f19 sang f20 (ngưỡng 10 px),Pending visual confirmation
+17,17,road_curb,QCV-23,polyline nhảy không đo được (hai frame gần như không chồng nhau) từ f16 sang f17 (ngưỡng 10 px),Pending visual confirmation
+18,21,road_curb,QCV-23,polyline nhảy 43.5 px từ f20 sang f21 (ngưỡng 10 px),Pending visual confirmation
+18,22,road_curb,QCV-23,polyline nhảy 12.6 px từ f21 sang f22 (ngưỡng 10 px),Pending visual confirmation
+18,23,road_curb,QCV-23,polyline nhảy 36.9 px từ f22 sang f23 (ngưỡng 10 px),Pending visual confirmation
+22,23,drivable,QCV-23,polygon nhảy 13.6 px từ f22 sang f23 (ngưỡng 10 px),Pending visual confirmation
+22,24,drivable,QCV-23,polygon nhảy 13.6 px từ f23 sang f24 (ngưỡng 10 px),Pending visual confirmation
+22,26,drivable,QCV-23,polygon nhảy 20.8 px từ f25 sang f26 (ngưỡng 10 px),Pending visual confirmation
+22,28,drivable,QCV-23,polygon nhảy 16.4 px từ f27 sang f28 (ngưỡng 10 px),Pending visual confirmation
+23,28,road_curb,QCV-23,polyline nhảy 13.6 px từ f27 sang f28 (ngưỡng 10 px),Pending visual confirmation
+24,29,road_curb,QCV-23,polyline nhảy 14.6 px từ f28 sang f29 (ngưỡng 10 px),Pending visual confirmation
+24,32,road_curb,QCV-23,polyline nhảy không đo được (hai frame gần như không chồng nhau) từ f31 sang f32 (ngưỡng 10 px),Pending visual confirmation
+24,36,road_curb,QCV-23,polyline nhảy 14.5 px từ f35 sang f36 (ngưỡng 10 px),Pending visual confirmation
+24,40,road_curb,QCV-23,polyline nhảy không đo được (hai frame gần như không chồng nhau) từ f39 sang f40 (ngưỡng 10 px),Pending visual confirmation
+24,42,road_curb,QCV-23,polyline nhảy 16.5 px từ f41 sang f42 (ngưỡng 10 px),Pending visual confirmation
+26,34,road_curb,QCV-23,polyline nhảy 13.8 px từ f33 sang f34 (ngưỡng 10 px),Pending visual confirmation
+26,35,road_curb,QCV-23,polyline nhảy 35.3 px từ f34 sang f35 (ngưỡng 10 px),Pending visual confirmation
+26,41,road_curb,QCV-23,polyline nhảy 16.7 px từ f40 sang f41 (ngưỡng 10 px),Pending visual confirmation
+26,42,road_curb,QCV-23,polyline nhảy 17.2 px từ f41 sang f42 (ngưỡng 10 px),Pending visual confirmation
+26,43,road_curb,QCV-23,polyline nhảy 27.9 px từ f42 sang f43 (ngưỡng 10 px),Pending visual confirmation
+26,44,road_curb,QCV-23,polyline nhảy 33.1 px từ f43 sang f44 (ngưỡng 10 px),Pending visual confirmation
+26,45,road_curb,QCV-23,polyline nhảy 28.5 px từ f44 sang f45 (ngưỡng 10 px),Pending visual confirmation
+27,38,drivable,QCV-23,polygon nhảy 31.5 px từ f37 sang f38 (ngưỡng 10 px),Pending visual confirmation
+27,39,drivable,QCV-23,polygon nhảy 16.1 px từ f38 sang f39 (ngưỡng 10 px),Pending visual confirmation
+27,42,drivable,QCV-23,polygon nhảy 23.8 px từ f41 sang f42 (ngưỡng 10 px),Pending visual confirmation
+30,44,road_curb,QCV-23,polyline nhảy không đo được (hai frame gần như không chồng nhau) từ f43 sang f44 (ngưỡng 10 px),Pending visual confirmation
+0,7,lane,QCV-24,"track vắng f7–f12 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Pending visual confirmation
+0,14,lane,QCV-24,"track vắng f14–f14 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Pending visual confirmation
+0,22,lane,QCV-24,"track vắng f22–f30 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Pending visual confirmation
+0,36,lane,QCV-24,"track vắng f36–f37 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Pending visual confirmation
+0,41,lane,QCV-24,"track vắng f41–f43 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Pending visual confirmation
+3,11,drivable,QCV-24,"track vắng f11–f11 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Pending visual confirmation
+4,0,drivable,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Pending visual confirmation
+5,0,drivable,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Pending visual confirmation
+7,2,drivable,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Pending visual confirmation
+8,3,drivable,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Pending visual confirmation
+9,3,drivable,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Pending visual confirmation
+10,4,road_curb,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Pending visual confirmation
+11,5,drivable,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Pending visual confirmation
+12,20,lane,QCV-24,"track vắng f20–f22 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Pending visual confirmation
+12,42,lane,QCV-24,"track vắng f42–f43 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Pending visual confirmation
+13,7,drivable,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Pending visual confirmation
+14,7,drivable,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Pending visual confirmation
+16,15,drivable,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Pending visual confirmation
+18,18,road_curb,QCV-24,"track vắng f18–f19 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Pending visual confirmation
+19,17,drivable,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Pending visual confirmation
+20,20,road_curb,QCV-24,"track vắng f20–f20 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Pending visual confirmation
+20,22,road_curb,QCV-24,"track vắng f22–f23 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Pending visual confirmation
+20,25,road_curb,QCV-24,"track vắng f25–f25 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Pending visual confirmation
+20,29,road_curb,QCV-24,"track vắng f29–f29 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Pending visual confirmation
+23,27,road_curb,QCV-24,track chỉ có 2 frame (< 3): nhãn rác hoặc bị cắt?,Pending visual confirmation
+24,33,road_curb,QCV-24,"track vắng f33–f34 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Pending visual confirmation
+24,37,road_curb,QCV-24,"track vắng f37–f37 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Pending visual confirmation
+25,31,drivable,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Pending visual confirmation
+26,47,road_curb,QCV-24,"track vắng f47–f48 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Pending visual confirmation
+28,39,road_curb,QCV-24,"track vắng f39–f39 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Pending visual confirmation
+30,41,road_curb,QCV-24,"track vắng f41–f41 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Pending visual confirmation
+31,48,road_curb,QCV-24,"track vắng f48–f48 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Pending visual confirmation
+32,49,road_curb,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Pending visual confirmation

@@ -1,0 +1,147 @@
+﻿clip,track_id,label,frame,candidate_code,detail,status
+clip_086,0,lane,39,QCV-23,polyline nhảy 85.5 px từ f38 sang f39 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,0,lane,40,QCV-23,polyline nhảy 26.8 px từ f39 sang f40 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,2,drivable,1,QCV-23,polygon nhảy 30.5 px từ f0 sang f1 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,2,drivable,2,QCV-23,polygon nhảy 62.3 px từ f1 sang f2 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,2,drivable,3,QCV-23,polygon nhảy 22.1 px từ f2 sang f3 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,2,drivable,4,QCV-23,polygon nhảy 45.0 px từ f3 sang f4 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,2,drivable,5,QCV-23,polygon nhảy 55.3 px từ f4 sang f5 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,2,drivable,6,QCV-23,polygon nhảy 24.7 px từ f5 sang f6 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,2,drivable,7,QCV-23,polygon nhảy 11.5 px từ f6 sang f7 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,2,drivable,8,QCV-23,polygon nhảy 37.4 px từ f7 sang f8 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,2,drivable,10,QCV-23,polygon nhảy 16.5 px từ f9 sang f10 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,2,drivable,11,QCV-23,polygon nhảy 52.6 px từ f10 sang f11 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,2,drivable,12,QCV-23,polygon nhảy 57.1 px từ f11 sang f12 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,1,QCV-23,polygon nhảy 26.0 px từ f0 sang f1 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,2,QCV-23,polygon nhảy 12.6 px từ f1 sang f2 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,3,QCV-23,polygon nhảy 34.7 px từ f2 sang f3 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,5,QCV-23,polygon nhảy 32.5 px từ f4 sang f5 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,6,QCV-23,polygon nhảy 22.6 px từ f5 sang f6 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,7,QCV-23,polygon nhảy 29.9 px từ f6 sang f7 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,8,QCV-23,polygon nhảy 38.8 px từ f7 sang f8 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,9,QCV-23,polygon nhảy 45.2 px từ f8 sang f9 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,10,QCV-23,polygon nhảy 10.6 px từ f9 sang f10 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,13,QCV-23,polygon nhảy 89.5 px từ f12 sang f13 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,14,QCV-23,polygon nhảy 21.2 px từ f13 sang f14 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,15,QCV-23,polygon nhảy 32.5 px từ f14 sang f15 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,16,QCV-23,polygon nhảy 33.9 px từ f15 sang f16 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,17,QCV-23,polygon nhảy 18.6 px từ f16 sang f17 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,18,QCV-23,polygon nhảy 22.9 px từ f17 sang f18 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,20,QCV-23,polygon nhảy 10.3 px từ f19 sang f20 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,21,QCV-23,polygon nhảy 22.9 px từ f20 sang f21 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,22,QCV-23,polygon nhảy 16.5 px từ f21 sang f22 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,23,QCV-23,polygon nhảy 17.3 px từ f22 sang f23 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,27,QCV-23,polygon nhảy 48.2 px từ f26 sang f27 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,30,QCV-23,polygon nhảy 57.8 px từ f29 sang f30 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,37,QCV-23,polygon nhảy 54.3 px từ f36 sang f37 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,39,QCV-23,polygon nhảy 36.6 px từ f38 sang f39 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,42,QCV-23,polygon nhảy 24.5 px từ f41 sang f42 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,46,QCV-23,polygon nhảy 14.4 px từ f45 sang f46 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,1,QCV-23,polygon nhảy 11.4 px từ f0 sang f1 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,2,QCV-23,polygon nhảy 48.6 px từ f1 sang f2 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,3,QCV-23,polygon nhảy 87.5 px từ f2 sang f3 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,4,QCV-23,polygon nhảy 14.4 px từ f3 sang f4 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,5,QCV-23,polygon nhảy 36.7 px từ f4 sang f5 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,6,QCV-23,polygon nhảy 68.0 px từ f5 sang f6 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,7,QCV-23,polygon nhảy 13.2 px từ f6 sang f7 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,8,QCV-23,polygon nhảy 91.1 px từ f7 sang f8 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,10,QCV-23,polygon nhảy 26.8 px từ f9 sang f10 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,11,QCV-23,polygon nhảy 29.7 px từ f10 sang f11 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,12,QCV-23,polygon nhảy 54.0 px từ f11 sang f12 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,15,QCV-23,polygon nhảy 64.4 px từ f14 sang f15 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,16,QCV-23,polygon nhảy 16.2 px từ f15 sang f16 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,17,QCV-23,polygon nhảy 17.5 px từ f16 sang f17 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,18,QCV-23,polygon nhảy 19.0 px từ f17 sang f18 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,19,QCV-23,polygon nhảy 10.5 px từ f18 sang f19 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,20,QCV-23,polygon nhảy 47.3 px từ f19 sang f20 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,21,QCV-23,polygon nhảy 67.1 px từ f20 sang f21 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,23,QCV-23,polygon nhảy 64.7 px từ f22 sang f23 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,24,QCV-23,polygon nhảy 20.5 px từ f23 sang f24 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,26,QCV-23,polygon nhảy 46.1 px từ f25 sang f26 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,27,QCV-23,polygon nhảy 45.2 px từ f26 sang f27 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,28,QCV-23,polygon nhảy 18.8 px từ f27 sang f28 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,29,QCV-23,polygon nhảy 12.8 px từ f28 sang f29 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,30,QCV-23,polygon nhảy 90.3 px từ f29 sang f30 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,31,QCV-23,polygon nhảy 16.1 px từ f30 sang f31 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,32,QCV-23,polygon nhảy 89.1 px từ f31 sang f32 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,33,QCV-23,polygon nhảy 24.1 px từ f32 sang f33 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,35,QCV-23,polygon nhảy 31.2 px từ f34 sang f35 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,36,QCV-23,polygon nhảy 21.1 px từ f35 sang f36 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,37,QCV-23,polygon nhảy 120.7 px từ f36 sang f37 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,38,QCV-23,polygon nhảy 29.8 px từ f37 sang f38 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,39,QCV-23,polygon nhảy 35.9 px từ f38 sang f39 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,40,QCV-23,polygon nhảy 52.5 px từ f39 sang f40 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,41,QCV-23,polygon nhảy 81.4 px từ f40 sang f41 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,42,QCV-23,polygon nhảy 30.4 px từ f41 sang f42 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,43,QCV-23,polygon nhảy 23.1 px từ f42 sang f43 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,44,QCV-23,polygon nhảy 35.5 px từ f43 sang f44 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,45,QCV-23,polygon nhảy 52.5 px từ f44 sang f45 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,46,QCV-23,polygon nhảy 41.9 px từ f45 sang f46 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,47,QCV-23,polygon nhảy 10.5 px từ f46 sang f47 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,48,QCV-23,polygon nhảy 17.1 px từ f47 sang f48 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,5,drivable,49,QCV-23,polygon nhảy 20.8 px từ f48 sang f49 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,11,lane,25,QCV-23,polyline nhảy không đo được (hai frame gần như không chồng nhau) từ f24 sang f25 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,11,lane,45,QCV-23,polyline nhảy không đo được (hai frame gần như không chồng nhau) từ f44 sang f45 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,14,road_curb,12,QCV-23,polyline nhảy 26.1 px từ f11 sang f12 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,14,road_curb,14,QCV-23,polyline nhảy 12.8 px từ f13 sang f14 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,14,road_curb,15,QCV-23,polyline nhảy 13.6 px từ f14 sang f15 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,14,road_curb,17,QCV-23,polyline nhảy 25.1 px từ f16 sang f17 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,14,road_curb,19,QCV-23,polyline nhảy 18.0 px từ f18 sang f19 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,14,road_curb,20,QCV-23,polyline nhảy 21.4 px từ f19 sang f20 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,16,road_curb,17,QCV-23,polyline nhảy không đo được (hai frame gần như không chồng nhau) từ f16 sang f17 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,17,road_curb,21,QCV-23,polyline nhảy 43.5 px từ f20 sang f21 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,17,road_curb,22,QCV-23,polyline nhảy 12.6 px từ f21 sang f22 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,17,road_curb,23,QCV-23,polyline nhảy 36.9 px từ f22 sang f23 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,21,drivable,23,QCV-23,polygon nhảy 13.6 px từ f22 sang f23 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,21,drivable,24,QCV-23,polygon nhảy 13.6 px từ f23 sang f24 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,21,drivable,26,QCV-23,polygon nhảy 20.8 px từ f25 sang f26 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,21,drivable,28,QCV-23,polygon nhảy 16.4 px từ f27 sang f28 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,22,road_curb,28,QCV-23,polyline nhảy 13.6 px từ f27 sang f28 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,23,road_curb,29,QCV-23,polyline nhảy 14.6 px từ f28 sang f29 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,23,road_curb,32,QCV-23,polyline nhảy không đo được (hai frame gần như không chồng nhau) từ f31 sang f32 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,23,road_curb,36,QCV-23,polyline nhảy 14.5 px từ f35 sang f36 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,23,road_curb,40,QCV-23,polyline nhảy không đo được (hai frame gần như không chồng nhau) từ f39 sang f40 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,23,road_curb,42,QCV-23,polyline nhảy 16.5 px từ f41 sang f42 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,25,road_curb,34,QCV-23,polyline nhảy 13.8 px từ f33 sang f34 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,25,road_curb,35,QCV-23,polyline nhảy 35.3 px từ f34 sang f35 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,25,road_curb,41,QCV-23,polyline nhảy 16.7 px từ f40 sang f41 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,25,road_curb,42,QCV-23,polyline nhảy 17.2 px từ f41 sang f42 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,25,road_curb,43,QCV-23,polyline nhảy 27.9 px từ f42 sang f43 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,25,road_curb,44,QCV-23,polyline nhảy 33.1 px từ f43 sang f44 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,25,road_curb,45,QCV-23,polyline nhảy 28.5 px từ f44 sang f45 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,26,drivable,38,QCV-23,polygon nhảy 31.5 px từ f37 sang f38 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,26,drivable,39,QCV-23,polygon nhảy 16.1 px từ f38 sang f39 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,26,drivable,42,QCV-23,polygon nhảy 23.8 px từ f41 sang f42 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,29,road_curb,44,QCV-23,polyline nhảy không đo được (hai frame gần như không chồng nhau) từ f43 sang f44 (ngưỡng 10 px),Ch?a x?c nh?n b?ng video
+clip_086,0,lane,7,QCV-24,"track vắng f7–f12 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Ch?a x?c nh?n b?ng video
+clip_086,0,lane,14,QCV-24,"track vắng f14–f14 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Ch?a x?c nh?n b?ng video
+clip_086,0,lane,22,QCV-24,"track vắng f22–f30 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Ch?a x?c nh?n b?ng video
+clip_086,0,lane,36,QCV-24,"track vắng f36–f37 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Ch?a x?c nh?n b?ng video
+clip_086,0,lane,41,QCV-24,"track vắng f41–f43 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Ch?a x?c nh?n b?ng video
+clip_086,3,drivable,11,QCV-24,"track vắng f11–f11 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Ch?a x?c nh?n b?ng video
+clip_086,4,drivable,0,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Ch?a x?c nh?n b?ng video
+clip_086,6,drivable,2,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Ch?a x?c nh?n b?ng video
+clip_086,7,drivable,3,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Ch?a x?c nh?n b?ng video
+clip_086,8,drivable,3,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Ch?a x?c nh?n b?ng video
+clip_086,9,road_curb,4,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Ch?a x?c nh?n b?ng video
+clip_086,10,drivable,5,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Ch?a x?c nh?n b?ng video
+clip_086,11,lane,20,QCV-24,"track vắng f20–f22 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Ch?a x?c nh?n b?ng video
+clip_086,11,lane,42,QCV-24,"track vắng f42–f43 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Ch?a x?c nh?n b?ng video
+clip_086,12,drivable,7,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Ch?a x?c nh?n b?ng video
+clip_086,13,drivable,7,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Ch?a x?c nh?n b?ng video
+clip_086,15,drivable,15,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Ch?a x?c nh?n b?ng video
+clip_086,17,road_curb,18,QCV-24,"track vắng f18–f19 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Ch?a x?c nh?n b?ng video
+clip_086,18,drivable,17,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Ch?a x?c nh?n b?ng video
+clip_086,19,road_curb,20,QCV-24,"track vắng f20–f20 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Ch?a x?c nh?n b?ng video
+clip_086,19,road_curb,22,QCV-24,"track vắng f22–f23 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Ch?a x?c nh?n b?ng video
+clip_086,19,road_curb,25,QCV-24,"track vắng f25–f25 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Ch?a x?c nh?n b?ng video
+clip_086,19,road_curb,29,QCV-24,"track vắng f29–f29 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Ch?a x?c nh?n b?ng video
+clip_086,22,road_curb,27,QCV-24,track chỉ có 2 frame (< 3): nhãn rác hoặc bị cắt?,Ch?a x?c nh?n b?ng video
+clip_086,23,road_curb,33,QCV-24,"track vắng f33–f34 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Ch?a x?c nh?n b?ng video
+clip_086,23,road_curb,37,QCV-24,"track vắng f37–f37 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Ch?a x?c nh?n b?ng video
+clip_086,24,drivable,31,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Ch?a x?c nh?n b?ng video
+clip_086,25,road_curb,47,QCV-24,"track vắng f47–f48 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Ch?a x?c nh?n b?ng video
+clip_086,27,road_curb,39,QCV-24,"track vắng f39–f39 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Ch?a x?c nh?n b?ng video
+clip_086,29,road_curb,41,QCV-24,"track vắng f41–f41 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Ch?a x?c nh?n b?ng video
+clip_086,30,road_curb,48,QCV-24,"track vắng f48–f48 rồi quay lại, không đánh occluded: nếu bị che thì giữ track và bật occluded",Ch?a x?c nh?n b?ng video
+clip_086,31,road_curb,49,QCV-24,track chỉ có 1 frame (< 3): nhãn rác hoặc bị cắt?,Ch?a x?c nh?n b?ng video

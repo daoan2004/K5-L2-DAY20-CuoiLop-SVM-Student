@@ -1,0 +1,15 @@
+﻿hang_muc,truoc,sau,ghi_chu
+Tên file,264_clip_086_minhtriet.xml,264_clip_086_huuthinh.xml,
+SHA-256 nguồn,4ba0df08bd2466fa815e07c2f49f79578e73d32d4a49cc695edf7b32ecf5d1b2,,
+Tên task CVAT,264_clip_086_minhtriet,264_clip_086_minhtriet,
+Số frame,50,50,
+Số track,32,32,
+Số track-frame,289,289,
+Số track thay đổi nhãn,0,1,"Track 0, frame 0: đảo thứ tự hai đầu polyline cho cùng chiều với frame 1. Hai tọa độ gốc được giữ nguyên."
+Trường metadata riêng tư,4,0,
+QCV-21,0,0,Ứng viên cần kiểm trên video
+QCV-22,0,0,Ứng viên cần kiểm trên video
+QCV-23,114,114,Ứng viên cần kiểm trên video
+QCV-24,32,32,Ứng viên cần kiểm trên video
+Trạng thái,XML do Minh Triết cung cấp,Bản review đã chuẩn hóa hướng polyline,Chưa có kết quả phân xử
+Tổng khoảng cách giữa hai cặp đầu mút f0–f1 (px),372.22,226.83,"Chỉ số ghép đầu mút theo thứ tự điểm, chưa đánh giá độ chính xác so với video."
